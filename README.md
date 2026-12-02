@@ -1,6 +1,6 @@
 # US case law: The federal district courts of the Tenth Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Tenth Circuit, United States, which global-law reads at `united-states/ca10-district/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Tenth Circuit, United States, which global-law reads at `united-states/federal/ca10-district/caselaw/`.
 
 Every published opinion of the federal district courts of the Tenth Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 20,733 decisions from 1849-04-01 to the end of the source (F. Supp., F. Supp. 2d, F. Supp. 3d, F.R.D., B.R., F., F.2d, F. Cas., Colo. L. Rep., Alaska Fed.).
